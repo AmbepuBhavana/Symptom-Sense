@@ -1,0 +1,311 @@
+{
+  "users": [
+    {
+      "_id": "seeded-user-rahul-123",
+      "name": "Rahul Kumar",
+      "email": "rahul@example.com",
+      "passwordHash": "$2a$10$X86P7.xUp2N/69D1PjZ3n.sP8qRbeHwF76bV3XjCenD4gKzKj3332",
+      "age": 28,
+      "gender": "male",
+      "createdAt": "2026-06-10T12:00:00.000Z"
+    },
+    {
+      "name": "Verification Bot",
+      "email": "testbot@symptomsense.com",
+      "passwordHash": "$2a$10$.MQXt9agjoWg.xeZI.R2aOPBaM.88AALYd5P54BsZj4Dd3GIK4c5G",
+      "age": 35,
+      "gender": "other",
+      "_id": "cc304841-c64c-41fd-9252-aabdb0fb1cf5",
+      "createdAt": "2026-06-11T07:09:11.915Z"
+    },
+    {
+      "name": "Verification Bot",
+      "email": "testbot-1782826679956@symptomsense.com",
+      "passwordHash": "$2a$10$Ng4etFXCTSX0IzzvPoO6u.vrcSRT3cu8ZBgZqCCUDVBRabfQByRZK",
+      "age": 35,
+      "gender": "other",
+      "_id": "98805796-22dc-4b1f-b286-3dfa95d05168",
+      "createdAt": "2026-06-30T13:38:00.034Z"
+    }
+  ],
+  "reports": [
+    {
+      "_id": "seeded-report-1",
+      "userId": "seeded-user-rahul-123",
+      "symptoms": "I have a mild sore throat, sneezing, and runny nose since yesterday morning.",
+      "language": "English",
+      "patientContext": {
+        "age": 28,
+        "gender": "male"
+      },
+      "aiResult": {
+        "possibleConditions": [
+          {
+            "name": "Common Cold",
+            "likelihood": "high",
+            "description": "A mild viral infection of the nose and throat."
+          },
+          {
+            "name": "Allergic Rhinitis",
+            "likelihood": "medium",
+            "description": "Inflammation in the nose caused by allergens like pollen or dust."
+          }
+        ],
+        "severity": "low",
+        "precautions": [
+          "Stay warm and avoid sudden changes in temperature.",
+          "Drink plenty of water, broth, or decaffeinated tea.",
+          "Wash your hands frequently to avoid spreading germs."
+        ],
+        "seekDoctorIf": [
+          "Difficulty breathing or swallowing develops.",
+          "Fever exceeds 102°F or lasts more than 3 days.",
+          "Symptoms last more than 10 days without improvement."
+        ],
+        "homeRemedies": [
+          "Gargle with warm salt water to relieve throat discomfort.",
+          "Use saline nasal drops or rinses to clear congestion.",
+          "Take a spoonful of honey to soothe coughing."
+        ],
+        "disclaimer": "This is a seeded sample report from SymptomSense and is not a professional medical diagnosis."
+      },
+      "usedFallback": true,
+      "createdAt": "2026-06-10T14:30:00.000Z"
+    },
+    {
+      "_id": "seeded-report-2",
+      "userId": "seeded-user-rahul-123",
+      "symptoms": "I have a sudden dull headache, mild fatigue, and I feel slightly dehydrated.",
+      "language": "English",
+      "patientContext": {
+        "age": 28,
+        "gender": "male"
+      },
+      "aiResult": {
+        "possibleConditions": [
+          {
+            "name": "Tension Headache",
+            "likelihood": "high",
+            "description": "A common type of headache triggered by stress, fatigue, or muscle strain."
+          },
+          {
+            "name": "Dehydration Headache",
+            "likelihood": "medium",
+            "description": "Head pain resulting from the body not having enough fluids."
+          }
+        ],
+        "severity": "low",
+        "precautions": [
+          "Drink a large glass of water or electrolyte drink immediately.",
+          "Take a break from screen activities (computer, phone).",
+          "Rest in a quiet, dark room if possible."
+        ],
+        "seekDoctorIf": [
+          "The headache is sudden and extremely severe ('thunderclap' headache).",
+          "Accompanied by neck stiffness, fever, confusion, or visual loss.",
+          "Headache occurs after a head injury."
+        ],
+        "homeRemedies": [
+          "Apply a cold compress to the forehead or temples.",
+          "Massage neck and shoulder muscles gently.",
+          "Perform deep breathing exercises."
+        ],
+        "disclaimer": "This is a seeded sample report from SymptomSense and is not a professional medical diagnosis."
+      },
+      "usedFallback": true,
+      "createdAt": "2026-06-11T09:15:00.000Z"
+    },
+    {
+      "userId": "cc304841-c64c-41fd-9252-aabdb0fb1cf5",
+      "symptoms": "I have a constant headache and fever",
+      "language": "English",
+      "patientContext": {
+        "age": 35,
+        "gender": "other"
+      },
+      "aiResult": {
+        "possibleConditions": [
+          {
+            "name": "Common Cold / Viral Upper Respiratory Infection",
+            "likelihood": "high",
+            "description": "A common viral infection of the nose and throat."
+          },
+          {
+            "name": "Influenza (Flu)",
+            "likelihood": "medium",
+            "description": "A highly contagious viral infection affecting the respiratory system."
+          },
+          {
+            "name": "Strep Throat",
+            "likelihood": "low",
+            "description": "A bacterial infection causing inflammation and pain in the throat."
+          }
+        ],
+        "severity": "medium",
+        "precautions": [
+          "Stay hydrated by drinking plenty of water or herbal tea.",
+          "Get ample rest to help your body fight the infection.",
+          "Avoid contact with others to prevent spreading the illness."
+        ],
+        "seekDoctorIf": [
+          "Fever exceeds 103°F (39.4°C) or lasts more than 3 days.",
+          "You experience difficulty swallowing or breathing.",
+          "Symptoms worsen progressively."
+        ],
+        "homeRemedies": [
+          "Warm salt water gargles for throat relief.",
+          "Use a humidifier or inhale steam.",
+          "Take over-the-counter fever reducers like acetaminophen if appropriate."
+        ],
+        "disclaimer": "This is an automated rule-based fallback response and does not substitute for professional medical advice."
+      },
+      "usedFallback": true,
+      "_id": "2a12ec4e-e012-47f3-85ef-a3fc7dc22106",
+      "createdAt": "2026-06-11T07:09:11.927Z"
+    },
+    {
+      "userId": "6a2a7e3ca334062d6f9f792c",
+      "symptoms": "headache since from morning",
+      "language": "English",
+      "patientContext": {
+        "age": 24,
+        "gender": "female"
+      },
+      "aiResult": {
+        "possibleConditions": [
+          {
+            "name": "Tension Headache",
+            "likelihood": "high",
+            "description": "A mild to moderate pain that is often described as feeling like a tight band around the head."
+          },
+          {
+            "name": "Dehydration",
+            "likelihood": "medium",
+            "description": "A condition caused by the excessive loss of water from the body."
+          },
+          {
+            "name": "Migraine",
+            "likelihood": "low",
+            "description": "A neurological condition characterized by intense, throbbing headaches, often with nausea and light sensitivity."
+          }
+        ],
+        "severity": "low",
+        "precautions": [
+          "Drink a large glass of water immediately.",
+          "Rest in a quiet, dark room.",
+          "Reduce screen time."
+        ],
+        "seekDoctorIf": [
+          "Headache is sudden and extremely severe (described as a thunderclap).",
+          "Headache is accompanied by fever, stiff neck, confusion, or difficulty speaking.",
+          "You experience fainting or persistent vertigo."
+        ],
+        "homeRemedies": [
+          "Apply a cold compress to your forehead or neck.",
+          "Practice deep breathing or meditation.",
+          "Gentle head and neck massage."
+        ],
+        "disclaimer": "This is an automated rule-based fallback response and does not substitute for professional medical advice."
+      },
+      "usedFallback": true,
+      "_id": "aeb6c128-84ad-4ac3-8eba-e92caa5bbe80",
+      "createdAt": "2026-06-12T10:52:31.076Z"
+    },
+    {
+      "userId": "test-user",
+      "symptoms": "I have a headache and fever",
+      "language": "English",
+      "patientContext": {
+        "age": 30,
+        "gender": "other"
+      },
+      "aiResult": {
+        "possibleConditions": [
+          {
+            "name": "Common Cold / Viral Upper Respiratory Infection",
+            "likelihood": "high",
+            "description": "A common viral infection of the nose and throat."
+          },
+          {
+            "name": "Influenza (Flu)",
+            "likelihood": "medium",
+            "description": "A highly contagious viral infection affecting the respiratory system."
+          },
+          {
+            "name": "Strep Throat",
+            "likelihood": "low",
+            "description": "A bacterial infection causing inflammation and pain in the throat."
+          }
+        ],
+        "severity": "medium",
+        "precautions": [
+          "Stay hydrated by drinking plenty of water or herbal tea.",
+          "Get ample rest to help your body fight the infection.",
+          "Avoid contact with others to prevent spreading the illness."
+        ],
+        "seekDoctorIf": [
+          "Fever exceeds 103°F (39.4°C) or lasts more than 3 days.",
+          "You experience difficulty swallowing or breathing.",
+          "Symptoms worsen progressively."
+        ],
+        "homeRemedies": [
+          "Warm salt water gargles for throat relief.",
+          "Use a humidifier or inhale steam.",
+          "Take over-the-counter fever reducers like acetaminophen if appropriate."
+        ],
+        "disclaimer": "This is an automated rule-based fallback response and does not substitute for professional medical advice."
+      },
+      "usedFallback": true,
+      "_id": "a3f8ad8f-40ef-4ce7-b924-6b710d502b92",
+      "createdAt": "2026-06-17T11:41:11.414Z"
+    },
+    {
+      "userId": "98805796-22dc-4b1f-b286-3dfa95d05168",
+      "symptoms": "I have a constant headache and fever",
+      "language": "English",
+      "patientContext": {
+        "age": 35,
+        "gender": "other"
+      },
+      "aiResult": {
+        "possibleConditions": [
+          {
+            "name": "Common Cold / Viral Upper Respiratory Infection",
+            "likelihood": "high",
+            "description": "A common viral infection of the nose and throat."
+          },
+          {
+            "name": "Influenza (Flu)",
+            "likelihood": "medium",
+            "description": "A highly contagious viral infection affecting the respiratory system."
+          },
+          {
+            "name": "Strep Throat",
+            "likelihood": "low",
+            "description": "A bacterial infection causing inflammation and pain in the throat."
+          }
+        ],
+        "severity": "medium",
+        "precautions": [
+          "Stay hydrated by drinking plenty of water or herbal tea.",
+          "Get ample rest to help your body fight the infection.",
+          "Avoid contact with others to prevent spreading the illness."
+        ],
+        "seekDoctorIf": [
+          "Fever exceeds 103°F (39.4°C) or lasts more than 3 days.",
+          "You experience difficulty swallowing or breathing.",
+          "Symptoms worsen progressively."
+        ],
+        "homeRemedies": [
+          "Warm salt water gargles for throat relief.",
+          "Use a humidifier or inhale steam.",
+          "Take over-the-counter fever reducers like acetaminophen if appropriate."
+        ],
+        "disclaimer": "This is an automated rule-based fallback response and does not substitute for professional medical advice."
+      },
+      "usedFallback": true,
+      "_id": "97b1c6fa-0f29-4eff-a752-e116dcd32537",
+      "createdAt": "2026-06-30T13:38:00.044Z"
+    }
+  ]
+}
